@@ -13,6 +13,10 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
+* index on _email_, unique: true
+* index on _phone_number_, unique: true
+* index on _session_token, unique: true
+
 # Spots 
 
 | column name | data type |             details            |
@@ -26,6 +30,8 @@
 | host_id     | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+* index on _host_id_, references users
 
 # Reservations
 
@@ -41,6 +47,9 @@
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
+* index on _spot_id_, references spots
+* index on _guest_id_, references users
+
 # Reviews
 
 | column name | data type |             details            |
@@ -53,6 +62,9 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+* index on _user_id_, references users
+* index on _spot_id_, references spots
+
 # Photos
 
 | column name | data type |          details          |
@@ -60,3 +72,7 @@
 | id          | integer   | not null, primary key     |
 | spot_id     | integer   | not null, indexed         |
 | photo_url   | string    | not null, indexed, unique |
+
+* index on _spot_id_, references spots
+* index on _photo_url_, stored in AWS. 
+
