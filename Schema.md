@@ -15,7 +15,7 @@
 
 * index on _email_, unique: true
 * index on _phone_number_, unique: true
-* index on _session_token, unique: true
+* index on _session_token_, unique: true
 
 # Spots 
 
