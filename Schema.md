@@ -22,6 +22,7 @@
 | description | string    | not null                       |
 | price       | float     | not null                       |
 | address     | string    | not null                       |
+| booked      | boolean   | not null                       |
 | host_id     | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
@@ -34,6 +35,7 @@
 | start_date    | datetime  | not null                       |
 | end_date      | datetime  | not null                       |
 | number_guests | integer   | not null                       |
+| max_guests    | integer   | not null                       |
 | spot_id       | integer   | not null, indexed, foreign key |
 | guest_id      | integer   | not null, indexed, foreign key |
 | created_at    | datetime  | not null                       |
@@ -46,7 +48,15 @@
 | id          | integer   | not null, primary key          |
 | body        | text      | not null                       |
 | rating      | integer   | not null                       |
-| guest_id    | integer   | not null, indexed, foreign key |
+| user_id     | integer   | not null, indexed, foreign key |
 | spot_id     | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+# Photos
+
+| column name | data type |          details          |
+|:-----------:|:---------:|:-------------------------:|
+| id          | integer   | not null, primary key     |
+| spot_id     | integer   | not null, indexed         |
+| photo_url   | string    | not null, indexed, unique |
