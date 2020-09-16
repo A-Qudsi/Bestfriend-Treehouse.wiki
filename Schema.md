@@ -22,14 +22,19 @@
 | id          | integer   | not null, primary key          |
 | name        | string    | not null                       |
 | description | string    | not null                       |
+| latitude    | float     | not null, indexed              |
+| longitude   | float     | not null, indexed              |
+| max_guests  | integer   | not null                       |
 | price       | float     | not null                       |
 | address     | string    | not null                       |
-| booked      | boolean   | not null                       |
+| city        | string    | not null, indexed              | 
 | host_id     | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
 * index on _host_id_, references users
+* index on city
+* index on Latitude and longitude. 
 
 # Reservations
 
@@ -39,7 +44,6 @@
 | start_date    | datetime  | not null                       |
 | end_date      | datetime  | not null                       |
 | number_guests | integer   | not null                       |
-| max_guests    | integer   | not null                       |
 | spot_id       | integer   | not null, indexed, foreign key |
 | guest_id      | integer   | not null, indexed, foreign key |
 | created_at    | datetime  | not null                       |
