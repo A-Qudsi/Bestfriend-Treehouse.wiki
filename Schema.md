@@ -6,7 +6,6 @@
 | email           | string    | not null, indexed, unique |
 | fname           | string    | not null                  |
 | lname           | string    | not null                  |
-| phone_number    | integer   | not null, indexed, unique |
 | date_of_birth   | string    | not null |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
@@ -14,7 +13,6 @@
 | updated_at      | datetime  | not null                  |
 
 * index on _email_, unique: true
-* index on _phone_number_, unique: true
 * index on _session_token_, unique: true
 
 # Spots 
@@ -65,14 +63,4 @@
 * index on _user_id_, references users
 * index on _spot_id_, references spots
 
-# Photos
-
-| column name | data type |          details          |
-|:-----------:|:---------:|:-------------------------:|
-| id          | integer   | not null, primary key     |
-| spot_id     | integer   | not null, indexed         |
-| photo_url   | string    | not null, indexed, unique |
-
-* index on _spot_id_, references spots
-* index on _photo_url_, stored in AWS. 
 
