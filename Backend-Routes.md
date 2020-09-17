@@ -20,6 +20,7 @@
 
 ### Reservations
 * ```GET /api/users/:id/reservations``` - Returns a listing of all the users reservations.
+* ```GET /api/spot/:id/reservations``` - Returns a listing of all reservations for a spot.
 * ```POST /api/reservations``` - Creates a reservation for the spot.
 * ```PATCH /api/reservation/:id``` - Updates the reservation for the spot. 
 * ```DELETE /api/reservation/:id```- Deletes the reservation for the spot.
