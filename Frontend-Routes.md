@@ -28,8 +28,8 @@ Routes
   * ```SpotsReservationForm```
   * ```SpotProfileDetails```
   * ```SpotReviews```
-     ```SpotReviewForm```
-     ```EditSpotReview```
+    * ```SpotReviewForm```
+    * ```EditSpotReview```
   * ```CheckinCalendar```
   * ```GoogleLocation```
   * ```UserProfileDetails```
