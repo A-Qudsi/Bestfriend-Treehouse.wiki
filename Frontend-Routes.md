@@ -13,7 +13,7 @@ Routes
 * ```/login```
   * ```Session Form```
 
-* ```/logout```
+* ```/Signup```
   * ```Session Form```
 
 * ```/users/:id```
