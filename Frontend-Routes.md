@@ -22,7 +22,8 @@ Routes
   * ```UserReviews```
 
 * ```/spots```
-  * ```All Spots listings```
+  * ```SpotsIndex```
+    * ```SpotsIndexItem```
 
 * ```/spots/:id```
   * ```SpotsReservationForm```
